@@ -1,0 +1,16 @@
+{
+  "name": "Becoming Her \u2014 2027",
+  "short_name": "Becoming Her",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffafd",
+  "theme_color": "#681d39",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
